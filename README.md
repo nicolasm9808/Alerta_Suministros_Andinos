@@ -5,6 +5,8 @@ relaciona con el cliente y el producto, lo registra en una base de datos y avisa
 
 **n8n · Gemini · FastAPI · SQLite · Docker · Telegram**
 
+[Probar la API en línea](https://suministros-andinos-api.onrender.com/docs) · [Ver las capturas del flujo](flujo/evidencias/README.md)
+
 ![Flujo completo en n8n](flujo/evidencias/01_flujo.png)
 
 > Nació como una prueba técnica. La empresa, los clientes y los datos son ficticios. Algunos archivos conservan la
@@ -53,10 +55,20 @@ como estaba previsto. Las [23 capturas](flujo/evidencias/README.md) muestran cad
 
 La API tiene 27 pruebas automáticas con pytest.
 
-## Estado de la demo
+## Demo en línea
 
-El sistema completo estuvo publicado con HTTPS en Google Cloud en octubre de 2026. Ese servidor ya está apagado; quedan
-las capturas y los [archivos del despliegue](bonus/README.md). Para probarlo hoy, se levanta en local con Docker.
+La API está publicada en Render y se puede probar desde el navegador:
+
+- [Documentación interactiva](https://suministros-andinos-api.onrender.com/docs): abre un endpoint y elige *Try it out*.
+- [Ejemplo](https://suministros-andinos-api.onrender.com/productos/coincidencia?texto=resmas%20de%20papel): busca
+  "resmas de papel" y encuentra "Resma papel carta" en el catálogo.
+
+Usa un plan gratuito: si nadie la ha visitado en 15 minutos, la primera respuesta tarda cerca de un minuto. Cualquiera
+puede ver lo que se registre, así que no escribas datos reales. La base vuelve a los datos de prueba en cada reinicio.
+
+La demo no incluye n8n, Gemini ni Telegram. El sistema completo estuvo publicado con HTTPS en Google Cloud en octubre de
+2026; ese servidor ya está apagado. Quedan las [capturas](flujo/evidencias/README.md) y los
+[archivos del despliegue](bonus/README.md), y se puede levantar en local con Docker.
 
 ## Cómo ejecutarlo
 
