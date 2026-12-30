@@ -1,0 +1,14 @@
+# API de demostración en el plan gratuito de Render (sin n8n ni llaves).
+# El disco es temporal: cada vez que el servicio se reinicia, la base vuelve a los datos de prueba.
+services:
+  - type: web
+    name: suministros-andinos-api
+    runtime: docker
+    plan: free
+    region: virginia
+    dockerfilePath: ./api/Dockerfile
+    dockerContext: .
+    healthCheckPath: /salud
+    envVars:
+      - key: PORT
+        value: "8000"

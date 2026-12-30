@@ -22,8 +22,7 @@ python3 flujo/probar_anexo_b.py   # webhook en http://localhost:5678/webhook/sol
 
 ## Despliegue público (Google Cloud)
 
-- **Swagger:** <https://api.34-26-7-154.sslip.io/docs>
-- **Webhook:** `POST https://n8n.34-26-7-154.sslip.io/webhook/solicitud`
+Estuvo en línea en octubre de 2026. El servidor ya está apagado; esta sección documenta cómo se montó.
 
 | Pieza | Detalle |
 |---|---|

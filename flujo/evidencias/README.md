@@ -32,7 +32,7 @@ inválida y API caída se repitieron después en el servidor real (ver capturas)
 
 ## Capturas (servidor público, 2026-10-20)
 
-Tomadas en la instancia desplegada en Google Cloud (`https://n8n.34-26-7-154.sslip.io/webhook/solicitud`), con la
+Tomadas en la instancia que estuvo desplegada en Google Cloud (ya apagada), con la
 base de datos reiniciada para que los id coincidan con la tabla de arriba (61 a 65). Las pruebas se enviaron una por
 una por el webhook público.
 
